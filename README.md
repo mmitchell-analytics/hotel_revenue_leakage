@@ -74,8 +74,9 @@ The R Markdown notebook generates clear, presentation-ready visual layouts.
 
 2.**Cancellation Rates by Market Segment**
   <img width="1350" height="705" alt="image" src="https://github.com/user-attachments/assets/8cda2162-4d8f-4e6e-beaf-ff25431a0241" />
+  
 3. **Total Revenue Leakage by Market Segment**  
-  <img width="1350" height="705" alt="image" src="https://github.com/user-attachments/assets/8cda2162-4d8f-4e6e-beaf-ff25431a0241" />
+  <img width="1348" height="717" alt="Total Revenue Leakage by Market Segment" src="https://github.com/user-attachments/assets/a6f1ff95-ca25-4915-b3bb-abc01a298d1d" />
   
 4.  **ANOVA Feature Importance Chart**  
    <img width="1337" height="721" alt="image" src="https://github.com/user-attachments/assets/ab388bc8-b33d-497e-b07e-96f06c138695" />
